@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MERCEDES</title>
+
+<style>
+body{
+    font-family:'Segoe UI',Tahoma,sans-serif;
+    background:#f2f2f2;
+    direction:rtl;
+    margin:0;
+}
+
+h1{
+    text-align:center;
+    color:#c0392b;
+    margin:30px 0;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+    padding:20px;
+}
+
+.car{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.car:hover{
+    transform:translateY(-5px);
+}
+
+.car img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.car-content{
+    padding:20px;
+    text-align:center;
+}
+
+.price{
+    color:#c0392b;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 25px;
+    background:#111;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#c0392b;
+}
+
+/* زر العودة لصفحة الشركات */
+.back{
+   display:block;
+    text-align:center;
+    margin:10px auto 30px;
+    padding:10px 30px;
+    width:fit-content;
+    background:#c0392b;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+/* زر العودة للرئيسية */
+.home{
+    display:block;
+    text-align:center;
+    margin:10px auto 30px;
+    padding:10px 30px;
+    width:fit-content;
+    background:#c0392b;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.home:hover{
+    background:#a93226;
+}
+</style>
+</head>
+
+<body>
+
+<h1>MERCEDES</h1>
+
+<div class="container">
+
+    <div class="car">
+        <img src="https://www.egy-car.com/wp-content/uploads/2020/04/%D9%85%D8%B1%D8%B3%D9%8A%D8%AF%D8%B3-C200.jpg">
+        <div class="car-content">
+            <h3>مرسيدس C200 2020</h3>
+            <div class="price">27,000 دينار</div>
+            <a href="c200.html" class="btn">تفاصيل</a>
+        </div>
+    </div>
+
+    <div class="car">
+        <img src="https://arabgt.com/wp-content/uploads/2022/12/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D9%85%D8%B1%D8%B3%D9%8A%D8%AF%D8%B3-E300-2023-1.jpg">
+        <div class="car-content">
+            <h3>مرسيدس E300 2021</h3>
+            <div class="price">34,000 دينار</div>
+            <a href="e300.html" class="btn">تفاصيل</a>
+        </div>
+    </div>
+
+</div>
+
+<!-- أزرار التنقل -->
+<a href="cars.html" class="back"> العودة لصفحة الشركات</a>
+<a href="index.html" class="home">العودة للصفحة الرئيسية</a>
+
+</body>
+</html>

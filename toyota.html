@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOYOTA</title>
+
+<style>
+body{
+    font-family:'Segoe UI',Tahoma,sans-serif;
+    background:#f2f2f2;
+    direction:rtl;
+    margin:0;
+}
+h1{text-align:center;color:#c0392b;margin:30px 0}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+    padding:20px;
+}
+
+.car{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.car:hover{transform:translateY(-5px)}
+
+.car img{
+    width:100%;
+    height: 300px;
+    object-fit:cover;
+}
+
+.car-content{
+    padding:20px;
+    text-align:center;
+}
+
+.price{
+    color:#c0392b;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 25px;
+    background:#111;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+}
+.btn:hover{background:#c0392b}
+
+.back{
+    display:block;
+    text-align:center;
+    margin:10px auto 30px;
+    padding:10px 30px;
+    width:fit-content;
+    background:#c0392b;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+</style>
+</head>
+
+<body>
+
+<h1>TOYOTA</h1>
+
+<div class="container">
+
+<div class="car">
+<img src="https://ymimg1.b8cdn.com/resized/car_version/25330/pictures/8572760/webp_mobile_listing_main_14754_st1280_046.webp">
+<div class="car-content">
+<h3>تويوتا كامري 2022</h3>
+<div class="price">18,000 دينار</div>
+<a href="camry.html" class="btn">تفاصيل</a>
+</div>
+</div>
+
+<div class="car">
+<img src="https://sayaratelyoum.com/wp-content/uploads/2020/04/image-4.png">
+<div class="car-content">
+<h3>تويوتا كورولا 2021</h3>
+<div class="price">13,500 دينار</div>
+<a href="carola.html" class="btn">تفاصيل</a>
+</div>
+</div>
+
+</div>
+
+<a href="cars.html" class="back">⬅ العودة لصفحة الشركات</a>
+<a href="index.html" class="back">الصفحة الرئيسية</a>
+</body>
+</html>

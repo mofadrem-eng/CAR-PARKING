@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>السيارات</title>
+
+<style>
+body{
+    font-family:Segoe UI;
+    background:#f2f2f2;
+    direction:rtl;
+    text-align:center;
+}
+
+.container{
+    max-width:900px;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.brand{
+    background:white;
+    padding:50px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+    font-size:26px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.brand:hover{
+    transform:translateY(-5px);
+    background:#c0392b;
+    color:white;
+}
+
+.brand-link{
+    text-decoration:none;
+    color:inherit;
+}
+
+a{
+    display:inline-block;
+    margin-top:40px;
+    padding:10px 30px;
+    background:#c0392b;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<h1 style="margin-top:30px;">أنواع السيارات</h1>
+
+<div class="container">
+
+    <!-- BMW -->
+    <a href="bmw.html" class="brand-link">
+        <div class="brand">BMW</div>
+    </a>
+
+    <!-- MERCEDES -->
+    <a href="mercedes.html" class="brand-link">
+        <div class="brand">MERCEDES</div>
+    </a>
+
+    <!-- TOYOTA -->
+    <a href="toyota.html" class="brand-link">
+        <div class="brand">TOYOTA</div>
+    </a>
+
+</div>
+
+<a href="index.html">العودة للرئيسية</a>
+
+</body>
+</html>
